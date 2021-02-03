@@ -11,6 +11,7 @@ USE flags | Description
 -----|------
 `alac` | Include the Apple ALAC Decoder.
 `alsa` | Add support for media-libs/alsa-lib (Advanced Linux Sound Architecture)
+`jack` | Add support for the JACK Audio Connection Kit
 `convolution` | Add convolution filter support.
 `mbedtls` | Uses mbedtls for encryption.
 `openssl` | Uses openssl for encryption.
