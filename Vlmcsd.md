@@ -4,7 +4,7 @@ Vlmcsd is a KMS Emulator in C
 ---------
 #### Emerge
 ```
-# emerge media-sound/shairport-sync
+# emerge net-misc/vlmcsd
 ```
 ### Configuration
 --------
